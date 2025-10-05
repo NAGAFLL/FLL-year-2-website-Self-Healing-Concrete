@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Self-Healing Concrete Awareness</title>
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#">
+        <div class="logo"></div>
+        <h1>Concrete Reimagined</h1>
+      </a>
+      <nav class="nav-links">
+        <a href="#intro">Home</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#contact">Awareness & Reviews</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="intro">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">Innovative Materials</span>
+        <h2 class="title">Building Smarter: The Future of Concrete</h2>
+        <p class="subtitle">Discover how self-healing concrete is revolutionizing infrastructure by repairing itself—saving time, money, and the planet.</p>
+        <div class="hero-actions">
+          <a class="primary" href="#benefits">Learn More</a>
+          <a class="secondary" href="#contact">Get Involved</a>
+        </div>
+      </div>
+      <div class="hero-art" style="padding:0; border:none; box-shadow:none;">
+        <img src="colloseum.png" alt="COLLOSEUM CONCRETE Logo" style="width:100%; height:auto; object-fit:contain;" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section id="benefits">
+    <div class="wrap">
+      <h2 class="section-title">Why Self-Healing Concrete Matters</h2>
+      <p class="section-lead">This breakthrough material offers long-term solutions to infrastructure challenges.</p>
+      <div class="grid cols-3">
+        <div class="card">
+          <h3>Durability Boost</h3>
+          <p class="meta">Repairs cracks automatically, extending the life of structures.</p>
+        </div>
+        <div class="card">
+          <h3>Eco-Friendly</h3>
+          <p class="meta">Reduces waste and lowers carbon footprint by minimizing repairs.</p>
+        </div>
+        <div class="card">
+          <h3>Cost-Effective</h3>
+          <p class="meta">Minimizes maintenance and repair expenses over time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section id="how-it-works">
+    <div class="wrap">
+      <h2 class="section-title">How It Works</h2>
+      <p class="section-lead">Self-healing concrete uses smart technology to detect and repair damage automatically.</p>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>Detection</h3>
+          <p class="meta">An Arduino-like microcontroller monitors the concrete surface for cracks using embedded sensors.</p>
+        </div>
+        <div class="card">
+          <h3>Healing Process</h3>
+          <p class="meta">When a crack is detected, the system releases a limestone and vinegar mixture into the damaged area. The chemical reaction fills the crack and hardens within minutes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Awareness & Reviews Section -->
+  <!-- Awareness & Reviews Section -->
+<section id="contact">
+  <div class="wrap">
+    <h2 class="section-title">Join the Movement</h2>
+    <p class="section-lead">Share your thoughts, reviews, or questions about self-healing concrete. Your message will appear publicly below.</p>
+
+    <form class="card" id="contactForm">
+      <input type="text" name="name" id="name" placeholder="Your Name" required />
+      <textarea name="message" id="message" rows="3" placeholder="Your Message" required></textarea>
+      <button class="primary" type="submit">Post Message</button>
+    </form>
+
+    <!-- Messages will appear directly below the form -->
+    <div class="grid cols-1" id="messages" style="margin-top:20px;"></div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer>
+    <div class="wrap">
+      <div class="brand">
+        <div class="logo"></div>
+        <strong>Concrete Reimagined</strong>
+      
+  </footer>
+
+  <!-- External JS -->
+  <script src="form-handler.js"></script>
+</body>
+</html>
